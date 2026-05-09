@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gourmet Bistro Menu</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;1,400&family=Poppins:wght@300;400;600&display=swap');
+
+        :root {
+            --gold: #c5a059;
+            --dark: #1a1a1a;
+            --light: #fffcf5;
+            --text: #333;
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+
+        body {
+            background-color: var(--light);
+            font-family: 'Poppins', sans-serif;
+            color: var(--text);
+            display: flex;
+            justify-content: center;
+            padding: 40px 20px;
+        }
+
+        /* Menu Card Container */
+        .menu-card {
+            background: white;
+            max-width: 900px;
+            width: 100%;
+            display: flex;
+            box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+            border-radius: 10px;
+            overflow: hidden;
+            border: 1px solid #eee;
+        }
+
+        /* Sidebar Decor */
+        .sidebar {
+            width: 80px;
+            background: var(--dark);
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            color: var(--gold);
+            padding: 20px;
+        }
+
+        .sidebar h2 {
+            writing-mode: vertical-rl;
+            transform: rotate(180deg);
+            text-transform: uppercase;
+            letter-spacing: 8px;
+            font-family: 'Playfair Display', serif;
+            font-size: 1.5rem;
+        }
+
+        /* Main Content */
+        .main-content {
+            padding: 60px;
+            flex: 1;
+        }
+
+        header {
+            text-align: center;
+            margin-bottom: 50px;
+        }
+
+        header h1 {
+            font-family: 'Playfair Display', serif;
+            font-size: 3rem;
+            color: var(--dark);
+            margin-bottom: 10px;
+        }
+
+        .divider {
+            width: 60px;
+            height: 3px;
+            background: var(--gold);
+            margin: 0 auto 20px;
+        }
+
+        /* Menu Sections */
+        .menu-section {
+            margin-bottom: 40px;
+        }
+
+        .section-title {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.8rem;
+            color: var(--gold);
+            margin-bottom: 25px;
+            text-align: center;
+            font-style: italic;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 40px;
+        }
+
+        .item {
+            margin-bottom: 20px;
+        }
+
+        .item-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: baseline;
+            border-bottom: 1px dotted #ccc;
+            margin-bottom: 5px;
+        }
+
+        .item-name {
+            font-weight: 600;
+            font-size: 1.1rem;
+            color: var(--dark);
+            padding-right: 10px;
+            background: white;
+            position: relative;
+            bottom: -3px;
+        }
+
+        .price {
+            color: var(--gold);
+            font-weight: 600;
+            background: white;
+            padding-left: 10px;
+            position: relative;
+            bottom: -3px;
+        }
+
+        .description {
+            font-size: 0.85rem;
+            color: #777;
+            font-style: italic;
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .menu-card { flex-direction: column; }
+            .sidebar { width: 100%; height: 60px; }
+            .sidebar h2 { writing-mode: horizontal-tb; transform: rotate(0); letter-spacing: 4px; }
+            .grid { grid-template-columns: 1fr; }
+            .main-content { padding: 30px; }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="menu-card">
+        <div class="sidebar">
+            <h2>EST. 2026</h2>
+        </div>
+
+        <div class="main-content">
+            <header>
+                <h1>Lumière</h1>
+                <div class="divider"></div>
+                <p>FINE DINING & EXQUISITE WINES</p>
+            </header>
+
+            <section class="menu-section">
+                <h2 class="section-title">First Course</h2>
+                <div class="grid">
+                    <div class="item">
+                        <div class="item-header">
+                            <span class="item-name">Truffle Arancini</span>
+                            <span class="price">$18</span>
+                        </div>
+                        <p class="description">Wild mushrooms, black truffle oil, parmesan foam.</p>
+                    </div>
+                    <div class="item">
+                        <div class="item-header">
+                            <span class="item-name">Burrata & Peach</span>
+                            <span class="price">$16</span>
+                        </div>
+                        <p class="description">Heirloom tomatoes, balsamic glaze, fresh basil.</p>
+                    </div>
+                </div>
+            </section>
+
+            <section class="menu-section">
+                <h2 class="section-title">Main Course</h2>
+                <div class="grid">
+                    <div class="item">
+                        <div class="item-header">
+                            <span class="item-name">Herb Crusted Salmon</span>
+                            <span class="price">$32</span>
+                        </div>
+                        <p class="description">Asparagus tips, lemon butter sauce, baby potatoes.</p>
+                    </div>
+                    <div class="item">
+                        <div class="item-header">
+                            <span class="item-name">Wagyu Ribeye</span>
+                            <span class="price">$55</span>
+                        </div>
+                        <p class="description">Garlic confit, red wine reduction, bone marrow butter.</p>
+                    </div>
+                    <div class="item">
+                        <div class="item-header">
+                            <span class="item-name">Saffron Risotto</span>
+                            <span class="price">$28</span>
+                        </div>
+                        <p class="description">Scallops, garden peas, roasted pine nuts.</p>
+                    </div>
+                    <div class="item">
+                        <div class="item-header">
+                            <span class="item-name">Duck Confit</span>
+                            <span class="price">$38</span>
+                        </div>
+                        <p class="description">Cherry glaze, parsnip puree, braised red cabbage.</p>
+                    </div>
+                </div>
+            </section>
+
+            <section class="menu-section">
+                <h2 class="section-title">Sweet Ending</h2>
+                <div class="grid">
+                    <div class="item">
+                        <div class="item-header">
+                            <span class="item-name">Lava Cake</span>
+                            <span class="price">$14</span>
+                        </div>
+                        <p class="description">70% dark chocolate, vanilla bean gelato.</p>
+                    </div>
+                    <div class="item">
+                        <div class="item-header">
+                            <span class="item-name">Lemon Posset</span>
+                            <span class="price">$12</span>
+                        </div>
+                        <p class="description">Shortbread crumble, fresh raspberries.</p>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </div>
+
+</body>
+</html>
